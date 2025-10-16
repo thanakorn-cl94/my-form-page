@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ฟอร์มขอรายละเอียดเว็บขายของ</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+<div class="container mt-5">
+    <h2 class="mb-4">ฟอร์มขอรายละเอียดเว็บขายของ</h2>
+    <form id="webForm">
+        <!-- ข้อมูลร้าน / สินค้า -->
+        <h4>1. ข้อมูลร้าน / สินค้า</h4>
+        <div class="mb-3">
+            <label class="form-label">ชื่อร้าน / แบรนด์</label>
+            <input type="text" class="form-control" name="brand" required>
+        </div>
+        <div class="mb-3">
+            <label class="form-label">ประเภทสินค้าที่ขาย</label>
+            <input type="text" class="form-control" name="productType" required>
+        </div>
+        <div class="mb-3">
+            <label class="form-label">จำนวนสินค้าประมาณ</label>
+            <input type="number" class="form-control" name="productCount" required>
+        </div>
+        <div class="mb-3">
+            <label class="form-label">มีรูปสินค้า / โลโก้พร้อมไหม?</label>
+            <select class="form-select" name="hasLogo" required>
+                <option value="">เลือก</option>
+                <option value="มี">มี</option>
+                <option value="ไม่มี">ไม่มี</option>
+            </select>
+        </div>
+
+        <!-- ฟีเจอร์ที่ต้องการ -->
+        <h4>2. ฟีเจอร์ที่ต้องการ</h4>
+        <div class="form-check">
+            <input class="form-check-input" type="checkbox" name="features" value="แสดงสินค้า / แคตตาล็อก">
+            <label class="form-check-label">แสดงสินค้า / แคตตาล็อก</label>
+        </div>
+        <div class="form-check">
+            <input class="form-check-input" type="checkbox" name="features" value="ใส่ตะกร้า / สั่งซื้อสินค้า">
+            <label class="form-check-label">ใส่ตะกร้า / สั่งซื้อสินค้า</label>
+        </div>
+        <div class="form-check">
+            <input class="form-check-input" type="checkbox" name="features" value="เช็กสต๊อกสินค้าอัตโนมัติ">
+            <label class="form-check-label">เช็กสต๊อกสินค้าอัตโนมัติ</label>
+        </div>
+        <div class="form-check">
+            <input class="form-check-input" type="checkbox" name="features" value="ชำระเงินออนไลน์">
+            <label class="form-check-label">ชำระเงินออนไลน์ (PromptPay / QR / บัตรเครดิต)</label>
+        </div>
+        <div class="form-check">
+            <input class="form-check-input" type="checkbox" name="features" value="ระบบสมาชิก">
+            <label class="form-check-label">ระบบสมาชิก / ลูกค้าสมัครสมาชิก</label>
+        </div>
+        <div class="form-check">
+            <input class="form-check-input" type="checkbox" name="features" value="โปรโมชั่น / คูปอง / ส่วนลด">
+            <label class="form-check-label">โปรโมชั่น / คูปอง / ส่วนลด</label>
+        </div>
+        <div class="form-check">
+            <input class="form-check-input" type="checkbox" name="features" value="รีวิว / คะแนนสินค้า">
+            <label class="form-check-label">รีวิว / คะแนนสินค้า</label>
+        </div>
+        <div class="form-check mb-3">
+            <input class="form-check-input" type="checkbox" name="features" value="แจ้งเตือนออเดอร์">
+            <label class="form-check-label">แจ้งเตือนออเดอร์ทาง LINE / Email</label>
+        </div>
+        <div class="mb-3">
+            <label class="form-label">ฟีเจอร์อื่น ๆ</label>
+            <input type="text" class="form-control" name="otherFeatures">
+        </div>
+
+        <!-- การออกแบบ / สไตล์เว็บ -->
+        <h4>3. การออกแบบ / สไตล์เว็บ</h4>
+        <div class="mb-3">
+            <label class="form-label">ตัวอย่างเว็บที่ชอบ</label>
+            <input type="text" class="form-control" name="exampleWebsite">
+        </div>
+        <div class="mb-3">
+            <label class="form-label">สีหลัก / สีรอง / โลโก้</label>
+            <input type="text" class="form-control" name="colors">
+        </div>
+        <div class="mb-3">
+            <label class="form-label">รูปแบบที่ชอบ</label>
+            <select class="form-select" name="style">
+                <option value="">เลือก</option>
+                <option value="เรียบง่าย">เรียบง่าย</option>
+                <option value="โมเดิร์น">โมเดิร์น</option>
+                <option value="มีสีสัน">มีสีสัน</option>
+                <option value="อื่น ๆ">อื่น ๆ</option>
+            </select>
+        </div>
+
+        <!-- ข้อมูลอื่น ๆ -->
+        <h4>4. ข้อมูลอื่น ๆ / ข้อจำกัด</h4>
+        <div class="mb-3">
+            <label class="form-label">มีโดเมน / Hosting อยู่แล้วหรือไม่?</label>
+            <select class="form-select" name="hosting">
+                <option value="">เลือก</option>
+                <option value="มี">มี</option>
+                <option value="ไม่มี">ไม่มี</option>
+            </select>
+        </div>
+        <div class="mb-3">
+            <label class="form-label">งบประมาณโดยประมาณ</label>
+            <input type="number" class="form-control" name="budget">
+        </div>
+        <div class="mb-3">
+            <label class="form-label">ระยะเวลาที่ต้องการให้เสร็จ</label>
+            <input type="text" class="form-control" name="deadline">
+        </div>
+
+        <!-- ข้อสงสัย / คำถามเพิ่มเติม -->
+        <h4>5. ข้อสงสัย / คำถามเพิ่มเติม</h4>
+        <div class="mb-3">
+            <textarea class="form-control" rows="3" name="questions"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary">ดาวน์โหลดข้อมูล (.txt)</button>
+    </form>
+</div>
+
+<script>
+document.getElementById('webForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+
+    const form = e.target;
+    const data = new FormData(form);
+
+    let text = "";
+    text += "1. ข้อมูลร้าน / สินค้า\\n";
+    text += "ชื่อร้าน / แบรนด์: " + data.get('brand') + "\\n";
+    text += "ประเภทสินค้าที่ขาย: " + data.get('productType') + "\\n";
+    text += "จำนวนสินค้าประมาณ: " + data.get('productCount') + "\\n";
+    text += "มีรูปสินค้า / โลโก้พร้อมไหม: " + data.get('hasLogo') + "\\n\\n";
+
+    text += "2. ฟีเจอร์ที่ต้องการ\\n";
+    const features = data.getAll('features');
+    text += features.join(", ") + "\\n";
+    text += "ฟีเจอร์อื่น ๆ: " + data.get('otherFeatures') + "\\n\\n";
+
+    text += "3. การออกแบบ / สไตล์เว็บ\\n";
+    text += "ตัวอย่างเว็บที่ชอบ: " + data.get('exampleWebsite') + "\\n";
+    text += "สีหลัก / สีรอง / โลโก้: " + data.get('colors') + "\\n";
+    text += "รูปแบบที่ชอบ: " + data.get('style') + "\\n\\n";
+
+    text += "4. ข้อมูลอื่น ๆ / ข้อจำกัด\\n";
+    text += "มีโดเมน / Hosting อยู่แล้วหรือไม่: " + data.get('hosting') + "\\n";
+    text += "งบประมาณโดยประมาณ: " + data.get('budget') + "\\n";
+    text += "ระยะเวลาที่ต้องการให้เสร็จ: " + data.get('deadline') + "\\n\\n";
+
+    text += "5. ข้อสงสัย / คำถามเพิ่มเติม\\n";
+    text += data.get('questions') + "\\n";
+
+    // สร้างไฟล์และดาวน์โหลด
+    const blob = new Blob([text], { type: "text/plain;charset=utf-8" });
+    const link = document.createElement("a");
+    link.href = URL.createObjectURL(blob);
+    link.download = "customer_info.txt";
+    link.click();
+});
+</script>
+
+</body>
+</html>
